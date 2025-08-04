@@ -1,1 +1,1 @@
-ss
+[DISCORD](https://discord.gg/556wXCabWQ)
